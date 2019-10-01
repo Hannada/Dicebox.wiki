@@ -10,18 +10,20 @@ User
 
 
 Videos
-
-* url: not null
-* user_id:
+* title: string, not null
+* description: string, not null
+* url: string, not null
+* user_id: integer, not null
 
 Likes
 
-* user_id:
-* video_id:
-* comment_id:
+* user_id: integer, not null
+* video_id: integer, not null
+* comment_id: integer, not null
 
 Comments 
 
 body:  
 * user_id:
 * video_id:
+* author_id: integer
