@@ -27,3 +27,7 @@ The following routes, defined in App, will render components between Navbar and 
 * * VideoShow
 * /videos/videoId/edit
 * * VideoForm
+* /comments/new
+* * CommentForm
+* /comments/commentId/edit
+* * CommentForm
