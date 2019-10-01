@@ -8,7 +8,7 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between Navbar and Footer:
 
-* >/> 
+* /
 * * Home
 * /login
 * * SessionForm
@@ -17,3 +17,13 @@ The following routes, defined in App, will render components between Navbar and 
 * Feed
 * * VideoIndex
 * * * VideoIndexItem
+* /users/userId
+* * Profile Component
+* * VideoIndex
+* * * VideoIndexItem
+* /videos/new
+* * VideoForm
+* /videos/videoId
+* * VideoShow
+* /videos/videoId/edit
+* * VideoForm
