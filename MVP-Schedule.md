@@ -9,6 +9,7 @@
 * Logged in users can post vids
 * Users can view lists of vids
 * Logged in users can edit their posted vids (descriptions, tags, etc.)
+* Add video streaming
 
 4. Likes (W8D7-W9D1, 2 Days)
 * Users can like vids
